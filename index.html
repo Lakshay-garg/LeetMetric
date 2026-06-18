@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LeetMetric</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="masthead">
+        <div class="brand">
+          <span class="prompt">&gt;_</span>
+          <h1>LeetMetric</h1>
+        </div>
+        <p class="tagline">Pull any LeetCode profile and read the numbers.</p>
+      </header>
+
+      <section class="search" aria-label="Profile lookup">
+        <div class="user-input-container">
+          <span class="at">@</span>
+          <input
+            type="text"
+            placeholder="username"
+            id="user-input"
+            autocomplete="off"
+            spellcheck="false"
+          />
+          <button id="search-btn">Search</button>
+        </div>
+        <p class="hint" id="hint">
+          Letters, numbers, hyphen and underscore. Up to 15 characters.
+        </p>
+      </section>
+
+      <section class="stats-container" aria-live="polite">
+        <div class="progress">
+          <div class="progress-item">
+            <div class="easy-progress ring" data-accent="easy">
+              <svg viewBox="0 0 120 120" aria-hidden="true">
+                <circle class="ring-track" cx="60" cy="60" r="52" />
+                <circle class="ring-fill" cx="60" cy="60" r="52" />
+              </svg>
+              <div class="ring-center">
+                <span id="easy-label" class="ring-count">—</span>
+                <span class="ring-tier">Easy</span>
+              </div>
+            </div>
+          </div>
+          <div class="progress-item">
+            <div class="medium-progress ring" data-accent="medium">
+              <svg viewBox="0 0 120 120" aria-hidden="true">
+                <circle class="ring-track" cx="60" cy="60" r="52" />
+                <circle class="ring-fill" cx="60" cy="60" r="52" />
+              </svg>
+              <div class="ring-center">
+                <span id="medium-label" class="ring-count">—</span>
+                <span class="ring-tier">Medium</span>
+              </div>
+            </div>
+          </div>
+          <div class="progress-item">
+            <div class="hard-progress ring" data-accent="hard">
+              <svg viewBox="0 0 120 120" aria-hidden="true">
+                <circle class="ring-track" cx="60" cy="60" r="52" />
+                <circle class="ring-fill" cx="60" cy="60" r="52" />
+              </svg>
+              <div class="ring-center">
+                <span id="hard-label" class="ring-count">—</span>
+                <span class="ring-tier">Hard</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="stats-cards">
+          <!-- populated from JS -->
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
